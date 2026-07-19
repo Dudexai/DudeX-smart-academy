@@ -1,0 +1,38 @@
+.service-card {
+  padding: 48px;
+  border-radius: 24px;
+  display: flex;
+  gap: 48px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.service-content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.service-features {
+  flex: 1;
+  min-width: 300px;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+  .service-card {
+    padding: 32px 24px;
+    gap: 32px;
+  }
+  
+  .service-content, 
+  .service-features {
+    min-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .service-card {
+    padding: 24px 16px;
+    gap: 24px;
+  }
+}
